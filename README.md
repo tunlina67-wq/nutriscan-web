@@ -132,6 +132,16 @@ nutriscan-web/
 
 ---
 
+## Screenshots
+
+| 1. Snapshot | 2. Scanning |
+|---|---|
+| ![Snapshot](snapshot.png) | ![Scanning](scanning.png) |
+
+| 3. Reading the label | 4. Result |
+|---|---|
+| ![Reading the label](readinglabel.png) | ![Result](result.png) |
+
 ## 6. Put it online (GitHub → Hugging Face Spaces, free)
 
 The app runs on a free Hugging Face Space (2 vCPU, 16 GB RAM). Every push to GitHub's `main`
